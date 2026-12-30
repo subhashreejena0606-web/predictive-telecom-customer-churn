@@ -15,7 +15,7 @@ from sklearn.metrics import roc_auc_score, f1_score
 from sklearn.model_selection import StratifiedKFold, cross_val_score
 
 BASE = Path(__file__).resolve().parent
-DATA_PATH = BASE / "data" / "customers.csv"
+DATA_PATH = BASE / "customers.csv"
 
 st.set_page_config(
     page_title="Telecom Churn Intelligence",
