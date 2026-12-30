@@ -1,0 +1,65 @@
+tenure_months,contract,internet_service,monthly_charges_usd,total_charges_usd,security_service,streaming_service,failed_payments_90d,charges_per_tenure,service_count,Actual,Predicted,Error_Type
+45,annual,none,88,4077.11,0,0,1,90.60244444444444,0,0,0,Correct
+60,monthly,dsl,49,2827.56,1,1,2,47.126,3,0,1,False Positive
+0,annual,fiber,59,,0,0,1,,1,0,0,Correct
+48,monthly,fiber,65,2969.57,0,0,2,61.86604166666667,1,1,1,Correct
+1,annual,fiber,63,59.77,0,1,2,59.77,2,0,1,False Positive
+52,annual,dsl,25,1254.74,0,0,1,24.129615384615384,1,0,0,Correct
+57,monthly,dsl,20,1061.72,1,1,2,18.62666666666667,3,0,1,False Positive
+60,annual,fiber,29,1755.23,0,0,2,29.253833333333333,1,0,0,Correct
+20,two_year,fiber,39,789.12,0,1,0,39.456,2,0,0,Correct
+48,annual,dsl,23,1036.69,1,0,0,21.597708333333333,2,0,0,Correct
+12,monthly,dsl,34,405.42,0,0,0,33.785000000000004,1,0,1,False Positive
+47,annual,dsl,109,4610.88,1,1,0,98.10382978723405,3,0,0,Correct
+5,monthly,none,60,285.52,1,0,2,57.104,1,0,1,False Positive
+44,two_year,none,21,914.6,1,1,1,20.786363636363635,2,0,0,Correct
+16,monthly,none,82,1279.5,0,1,0,79.96875,1,1,1,Correct
+22,monthly,dsl,100,2279.46,1,1,2,103.61181818181818,3,1,1,Correct
+5,annual,none,102,459.03,0,0,1,91.806,0,0,1,False Positive
+6,annual,none,41,257.45,0,0,0,42.90833333333333,0,0,0,Correct
+50,two_year,none,31,1489.71,1,1,0,29.7942,2,0,0,Correct
+54,monthly,none,80,4188.47,1,0,1,77.56425925925926,1,1,0,False Negative
+54,two_year,fiber,95,5303.63,1,1,2,98.21537037037037,3,0,0,Correct
+38,monthly,none,35,1384.77,0,1,0,36.441315789473684,1,0,0,Correct
+1,annual,none,26,24.21,0,1,2,24.21,1,0,1,False Positive
+13,two_year,dsl,91,1105.87,1,1,0,85.06692307692308,3,0,0,Correct
+49,annual,none,54,2756.98,0,1,2,56.26489795918367,1,0,0,Correct
+1,monthly,none,31,28.73,0,1,1,28.73,1,0,1,False Positive
+14,two_year,none,79,1083.86,1,1,0,77.41857142857143,2,0,0,Correct
+0,annual,none,99,,0,0,1,,0,0,1,False Positive
+0,annual,fiber,63,,0,0,2,,1,0,1,False Positive
+10,monthly,none,62,638.84,0,1,1,63.884,1,0,1,False Positive
+46,annual,none,98,4409.64,0,1,0,95.86173913043478,1,0,0,Correct
+8,monthly,none,109,873.6,0,0,1,109.2,0,1,1,Correct
+17,annual,none,95,1694.94,1,1,1,99.70235294117647,2,1,0,False Negative
+31,two_year,none,34,960.07,1,0,1,30.970000000000002,1,0,0,Correct
+28,two_year,none,92,2704.12,0,1,2,96.57571428571428,1,0,1,False Positive
+15,annual,none,90,1259.74,1,0,0,83.98266666666667,1,0,0,Correct
+0,monthly,dsl,83,,0,1,0,,2,1,1,Correct
+5,two_year,dsl,58,296.24,1,1,1,59.248000000000005,3,0,0,Correct
+3,monthly,dsl,92,269.56,0,0,1,89.85333333333334,1,1,1,Correct
+0,monthly,fiber,79,,0,1,1,,2,0,1,False Positive
+42,monthly,dsl,21,912.55,0,1,0,21.72738095238095,2,0,1,False Positive
+47,monthly,dsl,55,2475.45,1,1,0,52.66914893617021,3,0,0,Correct
+23,annual,fiber,41,901.32,0,1,0,39.18782608695653,2,0,0,Correct
+56,monthly,dsl,87,4648.45,1,0,1,83.00803571428571,2,0,1,False Positive
+15,monthly,dsl,45,659.53,0,1,0,43.968666666666664,2,0,1,False Positive
+49,two_year,none,97,4694.9,0,1,0,95.8142857142857,1,0,0,Correct
+53,two_year,dsl,31,1606.76,0,1,2,30.316226415094338,2,0,0,Correct
+29,two_year,none,61,1805.22,0,1,1,62.24896551724138,1,0,0,Correct
+14,two_year,none,33,481.29,0,0,1,34.377857142857145,0,0,0,Correct
+2,two_year,fiber,30,55.22,1,0,2,27.61,2,0,0,Correct
+29,annual,none,60,1595.63,0,0,0,55.02172413793104,0,0,0,Correct
+43,annual,dsl,84,3397.11,0,0,1,79.00255813953488,1,0,0,Correct
+25,two_year,dsl,94,2313.71,1,0,0,92.5484,2,0,0,Correct
+59,annual,none,46,2713.6,0,1,0,45.99322033898305,1,0,0,Correct
+7,annual,dsl,52,340.69,1,1,1,48.67,3,0,1,False Positive
+50,annual,dsl,37,1686.29,0,0,2,33.7258,1,0,1,False Positive
+44,two_year,fiber,77,3465.35,0,0,2,78.75795454545454,1,0,0,Correct
+8,two_year,none,22,160.56,0,0,2,20.07,0,0,0,Correct
+1,monthly,none,63,57.69,1,1,0,57.69,2,0,1,False Positive
+58,annual,none,82,4375.85,1,1,2,75.44568965517242,2,0,0,Correct
+42,annual,fiber,90,3821.12,0,1,1,90.97904761904762,2,0,0,Correct
+44,two_year,dsl,88,3511.1,0,0,2,79.79772727272727,1,0,1,False Positive
+20,monthly,dsl,46,905.04,0,1,2,45.251999999999995,2,0,1,False Positive
+20,two_year,dsl,65,1192.44,1,1,2,59.622,3,0,1,False Positive
