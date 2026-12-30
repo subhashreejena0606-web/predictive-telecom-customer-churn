@@ -1,3 +1,8 @@
 # Optional model exploration; baseline uses standard library only
 pandas>=2.2,<4
 scikit-learn>=1.5,<2
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
